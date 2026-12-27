@@ -335,6 +335,10 @@ export const AUDIT_EVENTS = {
       "recipients_viewed",
       "send_started",
       "send_stopped",
+      "send_scheduled",
+      "send_rescheduled",
+      "send_schedule_canceled",
+      "send_schedule_failed",
     ],
   },
   attendance_certificate: {
